@@ -1,0 +1,31 @@
+# LangExtract Configuration Example
+# This config extracts patient names and medical conditions from clinical notes.
+
+model: gpt-4o-mini
+api_key: ${OPENAI_API_KEY}  # Or set OPENAI_API_KEY environment variable
+# base_url: http://localhost:11434/v1  # Uncomment for local models (ollama, vLLM, etc.)
+temperature: 0.0
+
+prompt_description: |
+  Extract patient names and medical conditions from the clinical note.
+  For each entity found, identify whether it is a "patient" (person's name)
+  or a "condition" (medical diagnosis or symptom).
+
+examples:
+  - text: "John Smith was diagnosed with type 2 diabetes and hypertension."
+    extractions:
+      - extraction_class: patient
+        extraction_text: John Smith
+      - extraction_class: condition
+        extraction_text: type 2 diabetes
+      - extraction_class: condition
+        extraction_text: hypertension
+
+  - text: "The patient, Mary Johnson, presents with chronic back pain and anxiety."
+    extractions:
+      - extraction_class: patient
+        extraction_text: Mary Johnson
+      - extraction_class: condition
+        extraction_text: chronic back pain
+      - extraction_class: condition
+        extraction_text: anxiety

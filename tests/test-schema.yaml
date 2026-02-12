@@ -1,0 +1,20 @@
+# Test schema for document analysis
+name: document_analyzer
+purpose: Extract key information from documents
+
+fields:
+  - name: document_type
+    description: Type of document (email, letter, report, invoice, note)
+    field_type: string
+
+  - name: main_topic
+    description: Primary subject in 2-4 words
+    field_type: string
+
+  - name: key_entities
+    description: Important names, organizations, or identifiers mentioned
+    field_type: list
+
+  - name: action_required
+    description: Whether action is needed (yes/no)
+    field_type: string

@@ -1,0 +1,20 @@
+Q4 Planning Meeting Notes
+Date: October 3, 2024
+Attendees: Sarah Chen, Mike Johnson, Lisa Park
+
+Agenda:
+1. Budget review
+2. Hiring plans
+3. Product roadmap
+
+Key Decisions:
+- Approved $50K budget for new marketing campaign
+- Will hire 2 senior engineers by end of November
+- Mobile app launch moved to Q1 2025
+
+Action Items:
+- Sarah: Prepare job descriptions by Oct 10
+- Mike: Finalize vendor contracts
+- Lisa: Update project timeline in Jira
+
+Next meeting: October 17, 2024

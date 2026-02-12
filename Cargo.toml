@@ -1,0 +1,22 @@
+[package]
+name = "langextract"
+version = "0.1.0"
+edition = "2021"
+description = "Structured information extraction from text using LLMs"
+license = "Apache-2.0"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+uuid = { version = "1", features = ["v4"] }
+thiserror = "2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

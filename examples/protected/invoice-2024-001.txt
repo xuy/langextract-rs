@@ -1,0 +1,21 @@
+INVOICE #2024-001
+
+From: Acme Web Services LLC
+To: John Smith
+    123 Main Street
+    Springfield, IL 62701
+
+Date: January 15, 2024
+Due: February 15, 2024
+
+Services Rendered:
+- Website hosting (annual)     $120.00
+- Domain renewal              $15.00
+- SSL certificate             $50.00
+
+Subtotal: $185.00
+Tax (8%): $14.80
+TOTAL DUE: $199.80
+
+Payment methods: Credit card, PayPal, Bank transfer
+Account #: ACME-JS-2024-001

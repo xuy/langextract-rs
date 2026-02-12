@@ -1,0 +1,52 @@
+CASE NO. 2024-CV-01234
+
+IN THE SUPERIOR COURT OF CALIFORNIA
+COUNTY OF LOS ANGELES
+
+ACME CORPORATION, a Delaware corporation,
+    Plaintiff,
+v.
+TECHSTART INC., a California corporation, and
+JOHN DOE, an individual,
+    Defendants.
+
+MEMORANDUM IN SUPPORT OF MOTION FOR SUMMARY JUDGMENT
+
+I. INTRODUCTION
+
+Plaintiff Acme Corporation ("Acme") respectfully submits this memorandum in support of its Motion for Summary Judgment against Defendants TechStart Inc. ("TechStart") and John Doe.
+
+II. STATEMENT OF FACTS
+
+On March 15, 2023, Acme Corporation entered into a Software License Agreement (the "Agreement") with TechStart Inc. The Agreement required TechStart to pay Acme $2.5 million in licensing fees over a period of 24 months.
+
+John Doe, as CEO of TechStart, personally guaranteed TechStart's obligations under the Agreement. The personal guarantee was executed at TechStart's offices located at 123 Innovation Drive, San Francisco, CA 94107.
+
+Despite repeated demands, TechStart has failed to make payments totaling $1.8 million. Acme's attorney, Sarah Chen of Morrison & Associates, sent a formal demand letter on September 1, 2023, which went unanswered.
+
+III. ARGUMENT
+
+A. TechStart Breached the Agreement
+
+The undisputed facts establish that TechStart materially breached the Agreement by failing to pay $1.8 million in licensing fees.
+
+B. John Doe is Liable Under the Personal Guarantee
+
+John Doe's personal guarantee makes him jointly and severally liable for TechStart's obligations.
+
+IV. CONCLUSION
+
+For the foregoing reasons, Acme Corporation respectfully requests that this Court grant summary judgment in its favor and award damages of $1.8 million plus interest and attorneys' fees.
+
+Dated: January 10, 2024
+
+Respectfully submitted,
+
+_____________________________
+Sarah Chen, Esq.
+Morrison & Associates
+500 Market Street, Suite 200
+San Francisco, CA 94105
+Phone: (415) 555-1234
+Email: schen@morrisonlaw.com
+Attorney for Plaintiff Acme Corporation

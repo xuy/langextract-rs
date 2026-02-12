@@ -1,0 +1,192 @@
+{
+  "document_id": "doc_76655f0f",
+  "preset": "legal",
+  "entities": {
+    "EMAIL_A": {
+      "original": "schen@morrisonlaw.com",
+      "occurrences": [
+        {
+          "start": 1899,
+          "end": 1920
+        }
+      ]
+    },
+    "DATE_A": {
+      "original": "March 15, 2023",
+      "occurrences": [
+        {
+          "start": 511,
+          "end": 525
+        }
+      ]
+    },
+    "CASE_NUM_A": {
+      "original": "2024-CV-01234",
+      "occurrences": [
+        {
+          "start": 9,
+          "end": 22
+        }
+      ]
+    },
+    "PARTY_C": {
+      "original": "John Doe",
+      "occurrences": [
+        {
+          "start": 189,
+          "end": 197
+        },
+        {
+          "start": 473,
+          "end": 481
+        },
+        {
+          "start": 729,
+          "end": 737
+        },
+        {
+          "start": 1346,
+          "end": 1354
+        },
+        {
+          "start": 1395,
+          "end": 1403
+        }
+      ]
+    },
+    "AMOUNT_A": {
+      "original": "$2.5 million",
+      "occurrences": [
+        {
+          "start": 669,
+          "end": 681
+        }
+      ]
+    },
+    "ADDRESS_A": {
+      "original": "123 Innovation Drive, San Francisco, CA 94107",
+      "occurrences": [
+        {
+          "start": 897,
+          "end": 942
+        }
+      ]
+    },
+    "DATE_C": {
+      "original": "January 10, 2024",
+      "occurrences": [
+        {
+          "start": 1705,
+          "end": 1721
+        }
+      ]
+    },
+    "ATTORNEY_A": {
+      "original": "Sarah Chen",
+      "occurrences": [
+        {
+          "start": 1049,
+          "end": 1059
+        },
+        {
+          "start": 1778,
+          "end": 1788
+        }
+      ]
+    },
+    "AMOUNT_B": {
+      "original": "$1.8 million",
+      "occurrences": [
+        {
+          "start": 1018,
+          "end": 1030
+        },
+        {
+          "start": 1310,
+          "end": 1322
+        },
+        {
+          "start": 1649,
+          "end": 1661
+        }
+      ]
+    },
+    "ATTORNEY_B": {
+      "original": "Morrison & Associates",
+      "occurrences": [
+        {
+          "start": 1063,
+          "end": 1084
+        },
+        {
+          "start": 1795,
+          "end": 1816
+        }
+      ]
+    },
+    "DATE_B": {
+      "original": "September 1, 2023",
+      "occurrences": [
+        {
+          "start": 1117,
+          "end": 1134
+        }
+      ]
+    },
+    "PARTY_A": {
+      "original": "Acme Corporation",
+      "occurrences": [
+        {
+          "start": 83,
+          "end": 99
+        },
+        {
+          "start": 312,
+          "end": 328
+        },
+        {
+          "start": 527,
+          "end": 543
+        },
+        {
+          "start": 1537,
+          "end": 1553
+        },
+        {
+          "start": 1944,
+          "end": 1960
+        }
+      ]
+    },
+    "PARTY_B": {
+      "original": "TechStart Inc.",
+      "occurrences": [
+        {
+          "start": 143,
+          "end": 157
+        },
+        {
+          "start": 440,
+          "end": 454
+        },
+        {
+          "start": 609,
+          "end": 623
+        }
+      ]
+    },
+    "PHONE_A": {
+      "original": "(415) 555-1234",
+      "occurrences": [
+        {
+          "start": 1877,
+          "end": 1891
+        }
+      ]
+    }
+  },
+  "stats": {
+    "total_entities": 14,
+    "total_redactions": 28
+  }
+}

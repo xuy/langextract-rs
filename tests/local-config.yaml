@@ -1,0 +1,22 @@
+# Config for local llama.cpp server (Gemma 4B)
+model: gemma-3-4b-it-q4_0.gguf
+api_key: not-needed
+base_url: http://localhost:8080/v1
+temperature: 0.0
+
+prompt_description: |
+  Extract entities from the text. For each entity found, identify:
+  - person: Names of people
+  - organization: Company or organization names
+  - location: Places or addresses
+  - date: Dates mentioned
+
+examples:
+  - text: "John Smith works at Google in Mountain View."
+    extractions:
+      - extraction_class: person
+        extraction_text: John Smith
+      - extraction_class: organization
+        extraction_text: Google
+      - extraction_class: location
+        extraction_text: Mountain View

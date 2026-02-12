@@ -1,0 +1,18 @@
+Patient: Robert Wilson
+DOB: 03/15/1985
+Date of Visit: December 5, 2024
+
+Chief Complaint: Persistent cough, mild fever
+
+Assessment:
+- Upper respiratory infection
+- Mild bronchitis
+
+Prescriptions:
+1. Amoxicillin 500mg - Take 1 capsule 3x daily for 10 days
+2. Guaifenesin 400mg - Take as needed for cough
+
+Follow-up: Return in 2 weeks if symptoms persist
+
+Dr. Emily Watson, MD
+Springfield Medical Center

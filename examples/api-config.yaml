@@ -1,0 +1,11 @@
+# Minimal API configuration (no extraction examples)
+# Use with --schema flag for dynamic schema-based extraction
+
+model: gpt-4o-mini
+api_key: ${OPENAI_API_KEY}
+# base_url: http://localhost:11434/v1  # For local models (ollama, etc.)
+temperature: 0.0
+
+# Placeholder - not used when --schema is provided
+prompt_description: ""
+examples: []

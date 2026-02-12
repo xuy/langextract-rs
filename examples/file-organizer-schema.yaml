@@ -1,0 +1,32 @@
+# Schema for organizing miscellaneous files
+# Use with: langextract catalog -c api-config.yaml -s file-organizer-schema.yaml -f protected/
+
+name: file_organizer
+purpose: Categorize files by type and topic for organization
+
+fields:
+  - name: document_type
+    description: Type of document (e.g., invoice, receipt, letter, report, notes, code, config, image_description)
+    field_type: string
+
+  - name: primary_topic
+    description: Main subject or topic of the document in 2-3 words
+    field_type: string
+
+  - name: date_reference
+    description: Any date mentioned or implied (YYYY-MM-DD format, or "unknown")
+    field_type: date
+    required: false
+
+  - name: entities
+    description: Key names, organizations, or identifiers mentioned (without revealing sensitive details)
+    field_type: list
+    required: false
+
+  - name: suggested_folder
+    description: Suggested folder name for organizing this file (e.g., "finance/invoices", "work/reports", "personal/medical")
+    field_type: string
+
+  - name: summary
+    description: One sentence summary without revealing private information
+    field_type: string
